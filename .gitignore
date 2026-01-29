@@ -1,0 +1,8 @@
+node_modules/
+.puppeteer
+.puppeteer-cache/
+.puppeteer-download/
+.pnp/
+.pnp.js
+.DS_Store
+pokemons.xlsx
